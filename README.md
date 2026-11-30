@@ -90,6 +90,17 @@ The tests verify orbital calculations, alignment recurrence, equal-altitude beha
 - Atmospheric drag and orbital perturbations are not considered.
 - The simulator is intended for educational purposes.
 
+## Screenshots
+
+### Satellite Orbit Visualization
+![Satellite Orbit Simulator](screenshots/simulator.png)
+
+### Alignment Event History
+![Alignment History](screenshots/history.png)
+
+### Satellite Alignment
+![Satellite Alignment](screenshots/alignment.png)
+
 ## Author
 
 R. Siva Thanishya
